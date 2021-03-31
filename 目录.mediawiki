@@ -1,4 +1,5 @@
 Welcome to the Programming wiki!
+
 # 算法
 ## 常见数据结构和算法
 ### 数组
@@ -28,12 +29,12 @@ Welcome to the Programming wiki!
 ### 继承
 ### 多态
 ### 问题
-* java为什么不支持多继承？[不支持多继承](https://time.geekbang.org/column/article/161114)
-* 如何使用接口类来实现多态特性？
-* 接口vs抽象类的区别？ [接口vs抽象类](https://time.geekbang.org/column/article/165103)
-* 抽象类比普通类在多态上优雅的原因？
-* 为什么基于接口而非实现编程？ [基于接口而非实现编程](https://time.geekbang.org/column/article/165114)
-* 为何说要多用组合少用继承？[多用组合少用继承](https://time.geekbang.org/column/article/169593) 
+#### java为什么不支持多继承？[不支持多继承](https://time.geekbang.org/column/article/161114)
+#### 如何使用接口类来实现多态特性？
+#### 接口vs抽象类的区别？ [接口vs抽象类](https://time.geekbang.org/column/article/165103)
+#### 抽象类比普通类在多态上优雅的原因？
+#### 为什么基于接口而非实现编程？ [基于接口而非实现编程](https://time.geekbang.org/column/article/165114)
+#### 为何说要多用组合少用继承？[多用组合少用继承](https://time.geekbang.org/column/article/169593) 
 ## 设计原则
 ### 高内聚、松耦合
 ### 单一职责原则
